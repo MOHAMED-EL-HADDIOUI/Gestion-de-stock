@@ -1,0 +1,10 @@
+# Local environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Java build and IDE output
+target/
+*.class
+.idea/
+.vscode/
